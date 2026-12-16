@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T15:29:30Z",
+ "generated": "2026-12-16T08:41:51Z",
  "recordCount": 40281,
  "recShards": 32,
  "idxKeys": [
@@ -45,7 +45,7 @@
    "id": "EU",
    "name": "EU Consolidated Financial Sanctions List (FSF)",
    "url": "https://webgate.ec.europa.eu/fsd/fsf",
-   "fetched": "2026-12-15T15:29:19Z",
+   "fetched": "2026-12-16T08:41:41Z",
    "sha256": "535dc79f649c22c9",
    "records": 6443
   },
@@ -53,15 +53,15 @@
    "id": "UN",
    "name": "UN Security Council Consolidated List",
    "url": "https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list",
-   "fetched": "2026-12-15T15:29:20Z",
-   "sha256": "215aaccb226db6cf",
+   "fetched": "2026-12-16T08:41:43Z",
+   "sha256": "0a647a54e22b483b",
    "records": 1008
   },
   {
    "id": "UK",
    "name": "UK Sanctions List (FCDO) - Open Government Licence v3.0",
    "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "fetched": "2026-12-15T15:29:23Z",
+   "fetched": "2026-12-16T08:41:45Z",
    "sha256": "fc46bf555940aa2b",
    "records": 6480
   },
@@ -69,8 +69,8 @@
    "id": "US",
    "name": "US Consolidated Screening List (trade.gov)",
    "url": "https://www.trade.gov/consolidated-screening-list",
-   "fetched": "2026-12-15T15:29:28Z",
-   "sha256": "64994f9f105042d5",
+   "fetched": "2026-12-16T08:41:50Z",
+   "sha256": "937a97fa09891834",
    "records": 26350
   }
  ],
